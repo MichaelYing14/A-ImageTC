@@ -1,0 +1,2 @@
+include py_rans/*.h
+include py_rans/*.cpp

@@ -1,0 +1,23 @@
+codec: elic
+adapter_type: fixed
+train_qp: 1
+start_layer_index: 2
+alpha: 0.1
+
+data_dir: data/imagenet
+qwen_path: pretrained/Qwen3-VL-8B-Instruct
+qwen_vision_path: assets/8b/vision
+siglip2_path: pretrained/siglip2-so400m-patch16-naflex
+assets_dir: assets/siglip2
+codec_path: checkpoints/elic/d1_{train_qp}.pth.tar
+init_checkpoint: null
+output_dir: outputs/train/8b/elic_qp{train_qp}
+
+seed: 42
+device: cuda
+epochs: 81
+num_subsets: 12
+batch_size: 256
+num_workers: 8
+lr: 0.0001
+weight_decay: 0.0
